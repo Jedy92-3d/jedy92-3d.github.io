@@ -1,4 +1,4 @@
-# Blockix | 2026-12-23
+# Blockix | 2026-12-28
 
 # Yandex Advertising Network
 33across.com, 0015a00003DKg9ZAAT, RESELLER, bbea06d9c4d2853c
@@ -6,14 +6,14 @@
 adagio.io, 1522, RESELLER
 adagio.io, 1546, RESELLER
 adagio.io, 1558, RESELLER
-adform.com, 2671, RESELLER, 9f5210a2f0999e32
+adform.com, 2671, RESELLER
 adform.com, 2831, RESELLER, 9f5210a2f0999e32
-adform.com, 3317, RESELLER, 9f5210a2f0999e32
+adform.com, 3317, RESELLER
 adingenious.com, 75075, RESELLER
 adingo.jp, 33045, RESELLER
 admanmedia.com, 613, RESELLER
 appnexus.com, 1019, RESELLER, f5ab79cb980f11d1
-appnexus.com, 12622, RESELLER, f5ab79cb980f11d1
+appnexus.com, 12622, RESELLER
 appnexus.com, 15349, RESELLER, f5ab79cb980f11d1
 betweendigital.com, 44727, RESELLER
 bigo.sg, 1114681, RESELLER
@@ -130,11 +130,13 @@ smartadserver.com, 5418, RESELLER, 060d053dcf45cbf3
 openx.com, 562423374, RESELLER, 6a698e2ec38604c6
 smaato.com, 1100059282, RESELLER, 07bcf65f187117b4
 yandex.com, 338512295, DIRECT
+yandex.com, 99368458, DIRECT
 appnexus.com, 12616, RESELLER, f5ab79cb980f11d1
 rubiconproject.com, 28169, RESELLER, 0bfd66d529a55807
 sharethrough.com, 5EQ7ZF1q, RESELLER, d53b998a7bd4ecd2
 video.unrulymedia.com, 894246135, RESELLER, 98c21ef9a666c68b
 yango-ads.com, 338512295, DIRECT
+yango-ads.com, 99368458, DIRECT
 kidoz.net, 15614, RESELLER, a109366414b7335e
 pubmatic.com, 167323, RESELLER, 5d62403b186f2ace
 my-cast.tv, 987137, RESELLER, 8c33fe1bd714ffd7
